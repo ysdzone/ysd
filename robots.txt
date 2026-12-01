@@ -1,0 +1,8 @@
+# 御善道官方网站 robots.txt
+# https://www.ysd.zone
+
+User-agent: *
+Allow: /
+
+# 站点地图
+Sitemap: https://www.ysd.zone/sitemap.xml
